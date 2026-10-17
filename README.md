@@ -16,7 +16,7 @@ I build Python backends and production-minded AI systems, while developing a dee
 
 ## Direction
 
-I work on production software end to end, combining hands-on engineering with technical responsibility across architecture, backend, data, integrations, deployment and security in a small team.
+I am a Lead Software Engineer at [One Energy News](https://oneenergynews.com/), where I lead a small tech team and work on production software end to end: architecture, backend, data, integrations, deployment and security, including [WSB.One](https://wsb-one.com/), an offshore market intelligence platform.
 
 My path is converging across **Software Engineering, AI Engineering and Security Research**. Software is the foundation; AI is the current specialization; security is the next layer I am deliberately deepening.
 
@@ -33,11 +33,6 @@ RAG regression testing with retrieval evidence, deterministic abstention, benchm
 Reusable agent-first engineering control plane with task graphs, isolated worktrees, independent verification, MCP and adversarial review.
 
 **Agents · Orchestration · Verification · MCP · Evals**
-
-### [paper-skills](https://github.com/yuridomingues/paper-skills)
-Grounded scientific-manuscript review and drafting skills with segmented parallel analysis, evidence requirements, anti-hallucination guards and a citable archived release.
-
-**Agents · Scientific Writing · Verification · Grounding · DOI**
 
 ### [VIGIL](https://github.com/yuridomingues/vigil)
 Provenance-first OSINT investigation workbench for lawful public-source research, entity relationships, analyst review and explainable correlation.
@@ -57,6 +52,10 @@ Interactive web experiences about perception, time, music, choices and collectiv
 
 **Next.js · React · TypeScript · Creative Coding**<br>
 [Try it](https://yuridomingues.github.io/entre/)
+
+## Research
+
+**[Using medical images to build Deep Learning-based decision support solutions](https://revista.unifeso.edu.br/index.php/jopic/article/view/5279)**, co-authored paper in Portuguese. Revista da JOPIC, v. 3, n. 14, 2026. Data-centric selection and clustering of medical images (SSIM, NMI, K-Means, HDBSCAN) for better training sets.
 
 ## Engineering foundations
 
