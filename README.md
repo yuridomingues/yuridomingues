@@ -2,79 +2,85 @@
 
 # Yuri Domingues
 
-**Software Engineer · AI Engineering · Security Research**
+**Lead Software Engineer · AI Engineering · Security**
 
-I build Python backends and production-minded AI systems, while developing a deeper security research practice around AppSec, OSINT and trustworthy AI.
+I build Python backends and AI systems you can test and verify, and I am deepening a security practice around AppSec, OSINT and trustworthy AI.
 
 [Portfolio](https://yuridomingues.github.io) ·
 [LinkedIn](https://www.linkedin.com/in/domingues-yuri/) ·
-[Email](mailto:yuridomingues.contato@gmail.com)
+[Email](mailto:yuridomingues.contato@gmail.com) ·
+Teresópolis, Brazil
 
 </div>
 
 ---
 
-## Direction
+## Now
 
-I am a Lead Software Engineer at [One Energy News](https://oneenergynews.com/), where I lead a small tech team and work on production software end to end: architecture, backend, data, integrations, deployment and security, including [WSB.One](https://wsb-one.com/), an offshore market intelligence platform.
+I am **Lead Software Engineer at [One Energy News](https://oneenergynews.com/)**, promoted in September 2026, less than a year after joining as an intern. I lead a small tech team and own the group's production software end to end: architecture, backend, data, integrations, deployment and security.
 
-My path is converging across **Software Engineering, AI Engineering and Security Research**. Software is the foundation; AI is the current specialization; security is the next layer I am deliberately deepening.
+That includes [WSB.One](https://wsb-one.com/), an offshore market intelligence platform that tracks more than 600 vessels and assets, where I designed the automated web-scraping and data-processing pipeline that feeds its AI predictive models.
 
-I am especially interested in the intersection: reliable LLM systems, AI security, AppSec, OSINT, threat intelligence and investigation workflows where provenance, risk and evidence matter.
+My path converges across **Software Engineering, AI Engineering and Security**: software is the foundation, AI is the current specialization, and security is the next layer I am deliberately deepening.
 
-## Selected engineering work
+## Experience
+
+| Role | Company | When |
+| --- | --- | --- |
+| Lead Software Engineer | One Energy News · WSB Advisors | Sep 2026 – present |
+| Software Developer Intern | One Energy News · WSB Advisors | Jan 2026 – Aug 2026 |
+| Automation Developer | Montclair Energy · Solarcore (remote) | Oct 2025 – Dec 2025 |
+| Software Engineering Intern | PSTG-Tech | Aug 2024 – Oct 2025 |
+
+## Selected work
 
 ### [TraceRAG Core](https://github.com/yuridomingues/tracerag-core)
-RAG regression testing with retrieval evidence, deterministic abstention, benchmarks and CI.
+Regression testing for RAG retrieval: per-query evidence (source, chunk, distance), deterministic abstention when context is weak, and hit rate / MRR / source-recall benchmarks that run in CI.
 
-**Python · FastAPI · RAG · Evals · Retrieval Reliability**
+**Python · FastAPI · RAG · Evals · GitHub Actions**
+
+### [VIGIL](https://github.com/yuridomingues/vigil) · [live demo](https://vigil-osint.vercel.app)
+Provenance-first OSINT workbench: evidence ledger with source, collector, timestamp, reliability and hash; entity graph with confidence and human review; reports in HTML, Markdown, CSV, JSON and GraphML.
+
+**Python · FastAPI · React · Cytoscape · OSINT**
 
 ### [AI Engineering Harness](https://github.com/yuridomingues/ai-engineering)
-Reusable agent-first engineering control plane with task graphs, isolated worktrees, independent verification, MCP and adversarial review.
+A kit for working with coding agents without taking their word for it: deterministic task graphs, isolated worktrees, builder/verifier contracts, adversarial review and MCP. A task only closes with executable evidence.
 
 **Agents · Orchestration · Verification · MCP · Evals**
 
-### [VIGIL](https://github.com/yuridomingues/vigil)
-Provenance-first OSINT investigation workbench for lawful public-source research, entity relationships, analyst review and explainable correlation.
+### More
 
-**Python · FastAPI · React · OSINT · Graph Analysis**<br>
-[Live test environment](https://vigil-osint.vercel.app)
+- [**ENTRE**](https://yuridomingues.github.io/entre/): eight interactive browser experiences about perception, time, music and collective choices. *Next.js · TypeScript · Canvas*
+- [**Support System**](https://github.com/yuridomingues/support-system): full-stack ticketing with JWT auth, migrations, tests and Docker. *FastAPI · React · PostgreSQL*
+- [**Tech Sonic Inc.**](https://github.com/yuridomingues/techsonic-inc): team-built event ticketing with real-time seat locking. *.NET · Blazor · SignalR · SQL Server*
+- [**ESP32 automated irrigation**](https://github.com/yuridomingues/ESP32_Automated_Irrigation): soil and temperature monitoring over ESP-NOW with a live WebSocket dashboard. *C++ · ESP32*
+- **VIGIA** (private, undergraduate thesis): turns security findings into explainable risk prioritization and remediation plans for small teams. *AppSec · Supabase*
 
-## Product & creative lab
+## Research and writing
 
-### VIGIA
-Private TCC/product hypothesis for turning security findings and infrastructure signals into explainable risk prioritization and remediation work for small development teams.
+- **[Uso de imagens médicas para criação de soluções de apoio à decisão baseadas em Deep Learning](https://revista.unifeso.edu.br/index.php/jopic/article/view/5279)** (Using medical images to build Deep Learning-based decision support solutions), co-authored paper, Revista da JOPIC, v. 3, n. 14, 2026. Data-centric selection of colonoscopy and mammography images (SSIM, NMI, K-Means, HDBSCAN) to build more diverse training sets. Presented at X CONFESO (2025).
+- **Smart Impact IA** (ongoing research): AI platform for ESG and sustainable regional development; I develop the model.
+- **[Building intelligence, not noise: a Data-Centric approach to AI](https://oneenergynews.com/noticia/building-intelligence-not-noise-a-data-centric-approach-to-ai)**, One Energy News, 2026.
+- [Notes](https://yuridomingues.github.io/notes/) on programming, investigation and technology (in Portuguese).
 
-**AppSec · Threat Intelligence · Product Engineering · Supabase**
+## Education and community
 
-### [ENTRE](https://github.com/yuridomingues/entre)
-Interactive web experiences about perception, time, music, choices and collective life. A creative-technology lab for the human side of software.
-
-**Next.js · React · TypeScript · Creative Coding**<br>
-[Try it](https://yuridomingues.github.io/entre/)
-
-## Research
-
-**[Using medical images to build Deep Learning-based decision support solutions](https://revista.unifeso.edu.br/index.php/jopic/article/view/5279)**, co-authored paper in Portuguese. Revista da JOPIC, v. 3, n. 14, 2026. Data-centric selection and clustering of medical images (SSIM, NMI, K-Means, HDBSCAN) for better training sets.
-
-## Engineering foundations
-
-### [Support System](https://github.com/yuridomingues/support-system)
-Full-stack support-ticket system with authentication, migrations, tests and containerized local development.
-
-**FastAPI · React · PostgreSQL · Docker · JWT**
+- **B.Sc. Computer Science**, UNIFESO, 2024 – 2027 (expected). Robotics outreach scholarship holder and robotics teaching assistant.
+- **Technical Diploma in IT**, IFSul de Minas, 2021 – 2023.
+- President of the Computer Science Student Association (DACC) · co-founder and president of the Academic League of Cybersecurity and Digital Defense (LACDD) · student representative on FESO's academic board · Pint of Science Teresópolis ambassador (2025).
 
 ## Stack
 
-**Backend:** Python · FastAPI · Django · PostgreSQL · REST APIs<br>
-**AI:** LLMs · RAG · Agents · Evals · MCP · Ollama<br>
-**Systems:** Docker · Linux · CI/CD · Observability · Automation<br>
-**Security & Investigation:** AppSec · OSINT · threat intelligence · provenance · AI security<br>
-**Frontend:** React · Next.js · TypeScript
+**Backend:** Python · FastAPI · Django · PostgreSQL · REST APIs · C#/.NET<br>
+**Data & AI:** web scraping · data pipelines · LLMs · RAG · agents · evals · MCP · Deep Learning<br>
+**Infra:** Docker · AWS · Terraform · Linux · GitHub Actions<br>
+**Security:** AppSec · OSINT · threat intelligence · AI security<br>
+**Frontend:** TypeScript · React · Next.js
 
 ---
 
-I am interested in software/backend and AI Engineering roles where I can build systems end to end while moving deeper into AI security and security research.
+Open to software, backend and AI Engineering opportunities, and to collaborating on AI and security projects.
 
 <div align="center">
 
