@@ -2,7 +2,7 @@
 
 # Yuri Domingues
 
-**Lead Software Engineer · AI Engineering · Security**
+**Software Engineer · Tech Lead · AI Engineering**
 
 I build Python backends and AI systems you can test and verify, and I am deepening a security practice around AppSec, OSINT and trustworthy AI.
 
@@ -17,7 +17,7 @@ Teresópolis, Brazil
 
 ## Now
 
-I am **Lead Software Engineer at [One Energy News](https://oneenergynews.com/)**, promoted in September 2026, less than a year after joining as an intern. I lead a small tech team and own the group's production software end to end: architecture, backend, data, integrations, deployment and security.
+I am a **software engineer and tech lead at [One Energy News](https://oneenergynews.com/)**, promoted in September 2026, less than a year after joining as an intern. I lead a small tech team and own the group's production software end to end: architecture, backend, data, integrations, deployment and security.
 
 That includes [WSB.One](https://wsb-one.com/), an offshore market intelligence platform that tracks more than 600 vessels and assets, where I designed the automated web-scraping and data-processing pipeline that feeds its AI predictive models.
 
@@ -27,7 +27,7 @@ My path converges across **Software Engineering, AI Engineering and Security**: 
 
 | Role | Company | When |
 | --- | --- | --- |
-| Lead Software Engineer | One Energy News · WSB Advisors | Sep 2026 – present |
+| Software Engineer · Tech Lead | One Energy News · WSB Advisors | Sep 2026 – present |
 | Software Developer Intern | One Energy News · WSB Advisors | Jan 2026 – Aug 2026 |
 | Automation Developer | Montclair Energy · Solarcore (remote) | Oct 2025 – Dec 2025 |
 | Software Engineering Intern | PSTG-Tech | Aug 2024 – Oct 2025 |
