@@ -2,9 +2,9 @@
 
 # Yuri Domingues
 
-**Software Engineer · AI Engineering · Security**
+**Software Engineer | Python Backend & Applied AI**
 
-I build Python backends and AI systems you can test and verify, and I am deepening a security practice around AppSec, OSINT and trustworthy AI.
+I build Python APIs, data pipelines and automation for production systems. My applied AI work focuses on retrieval evaluation, traceable outputs and integrations that teams can test and maintain.
 
 [Portfolio](https://yuridomingues.github.io) ·
 [LinkedIn](https://www.linkedin.com/in/domingues-yuri/) ·
@@ -21,7 +21,7 @@ I am a **software engineer at [One Energy News](https://oneenergynews.com/)**, p
 
 That includes [WSB.One](https://wsb-one.com/), an offshore market intelligence platform that tracks more than 600 vessels and assets, where I designed the automated web-scraping and data-processing pipeline that feeds its AI predictive models.
 
-My path converges across **Software Engineering, AI Engineering and Security**: software is the foundation, AI is the current specialization, and security is the next layer I am deliberately deepening.
+I’m interested in backend and applied AI roles, and in freelance projects that automate data collection, reporting or internal document workflows.
 
 ## Experience
 
