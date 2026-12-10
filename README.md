@@ -2,9 +2,9 @@
 
 # Yuri Domingues
 
-**Software Engineer | Python Backend & Applied AI**
+**Software Engineer | Forward Deployed Engineering | AI & Cybersecurity**
 
-I build Python APIs, data pipelines and automation for production systems. My applied AI work focuses on retrieval evaluation, traceable outputs and integrations that teams can test and maintain.
+I investigate complex operational problems and build software to solve them, from requirements and architecture to deployment and verification. My technical interests span applied AI, cybersecurity and data intelligence.
 
 [Portfolio](https://yuridomingues.github.io) ·
 [LinkedIn](https://www.linkedin.com/in/domingues-yuri/) ·
@@ -17,17 +17,17 @@ Teresópolis, Brazil
 
 ## Now
 
-I am a **software engineer at [One Energy News](https://oneenergynews.com/)**, promoted in September 2026, less than a year after joining. I lead a small tech team and own the group's production software end to end: architecture, backend, data, integrations, deployment and security.
+I work as **Lead Software Engineer at [One Energy News](https://oneenergynews.com/)** (internship), taking on technical leadership in September 2026. I lead a small tech team and own the group's production software end to end: architecture, backend, data, integrations, deployment and security.
 
 That includes [WSB.One](https://wsb-one.com/), an offshore market intelligence platform that tracks more than 600 vessels and assets, where I designed the automated web-scraping and data-processing pipeline that feeds its AI predictive models.
 
-I’m interested in backend and applied AI roles, and in freelance projects that automate data collection, reporting or internal document workflows.
+My career direction is forward deployed engineering: working close to stakeholders, understanding operational constraints and delivering reliable systems. I am particularly interested in applied AI and cybersecurity.
 
 ## Experience
 
 | Role | Company | When |
 | --- | --- | --- |
-| Software Engineer | One Energy News · WSB Advisors | Sep 2026 – present |
+| Lead Software Engineer (Internship) | One Energy News · WSB Advisors | Sep 2026 – present |
 | Software Developer Intern | One Energy News · WSB Advisors | Jan 2026 – Aug 2026 |
 | Automation Developer | Montclair Energy · Solarcore (remote) | Oct 2025 – Dec 2025 |
 | Software Engineering Intern | PSTG-Tech | Aug 2024 – Oct 2025 |
@@ -80,7 +80,7 @@ A kit for working with coding agents without taking their word for it: determini
 
 ---
 
-Open to software, backend and AI Engineering opportunities, and to collaborating on AI and security projects.
+Open to Forward Deployed Engineering, Software Engineering, Applied AI and Cybersecurity opportunities.
 
 <div align="center">
 
