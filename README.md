@@ -2,9 +2,9 @@
 
 # Yuri Domingues
 
-**Software Engineer | Forward Deployed Engineering | AI & Cybersecurity**
+**Software Engineer | Forward Deployed Engineer (FDE) roles | AI Engineering & Cybersecurity**
 
-I investigate complex operational problems and build software to solve them, from requirements and architecture to deployment and verification. My technical interests span applied AI, cybersecurity and data intelligence.
+I turn operational problems into production software, from Python APIs and data pipelines to deployment and verification. I'm looking for Forward Deployed Engineer (FDE) roles focused on AI Engineering and Cybersecurity.
 
 [Portfolio](https://yuridomingues.github.io) ·
 [LinkedIn](https://www.linkedin.com/in/domingues-yuri/) ·
@@ -15,13 +15,11 @@ Teresópolis, Brazil
 
 ---
 
-## Now
+## Production work
 
-I work as **Lead Software Engineer at [One Energy News](https://oneenergynews.com/)** (internship), taking on technical leadership in September 2026. I lead a small tech team and own the group's production software end to end: architecture, backend, data, integrations, deployment and security.
+At **[One Energy News](https://oneenergynews.com/)** (Westhon), I work as a **Lead Software Engineer** in an internship. I coordinate technical priorities for a small team and work across backend, integrations, data, deployment, and application security.
 
-That includes [WSB.One](https://wsb-one.com/), an offshore market intelligence platform that tracks more than 600 vessels and assets, where I designed the automated web-scraping and data-processing pipeline that feeds its AI predictive models.
-
-My career direction is forward deployed engineering: working close to stakeholders, understanding operational constraints and delivering reliable systems. I am particularly interested in applied AI and cybersecurity.
+For **[WSB.One](https://wsb-one.com/)**, an offshore market intelligence platform that tracks more than 600 vessels and assets, I designed the automated data collection and processing pipeline that feeds its predictive models. I also help maintain the group's publishing and market intelligence platforms in production.
 
 ## Experience
 
@@ -80,10 +78,4 @@ A kit for working with coding agents without taking their word for it: determini
 
 ---
 
-Open to Forward Deployed Engineering, Software Engineering, Applied AI and Cybersecurity opportunities.
-
-<div align="center">
-
-**Build it. Measure it. Prove it works.**
-
-</div>
+Open to **Forward Deployed Engineer (FDE)** roles, as well as Software Engineering and AI Engineering opportunities involving integration, deployment, and security.
